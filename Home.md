@@ -2,6 +2,7 @@ This is a fork of the [Kafka Connect Sink Connector for S3](https://github.com/c
 
 Our customizations have been added to the following branch(es) of the _forked_ repo to support local builds:
 | Branch | Description |
+|--------|-------------|
 | snagajob/5.3.1.x | Additions to the 5.3.1 release of the connector plugin |
 
 To track the remote Confluent repository:
