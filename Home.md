@@ -49,7 +49,7 @@ This new service is configured using the following connector properties:
 notification.kafka.enabled=true
 notification.kafka.broker=localhost:9092
 notification.kafka.topic=s3-notification-topic
-notification.kafka.schemaRegistry=http://localhost:8081
+notification.kafka.schema.registry=http://localhost:8081
 notification.kafka.sasl.enabled=true (optional)
 notification.kafka.sasl.username=sasl-username (optional)
 notification.kafka.sasl.password=sasl-password (optional)
