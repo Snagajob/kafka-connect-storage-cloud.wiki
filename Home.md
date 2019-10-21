@@ -41,7 +41,7 @@ Description of builds of this repository that have been deployed to MyGet.
 |---------|-------------|
 |[5.3.1.1](https://www.myget.org/F/snagajob/maven/confluentinc/kafka-connect-s3/5.3.1.1/kafka-connect-s3-5.3.1.1.zip) | Added `NotificationService` (more details below) |
 
-# Notification Service
+## Notification Service
 We have added the concept of a `NotificationService` that publishes a notification after each file is uploaded to S3, along with a single `KafkaNotificationService` implementation that publishes those notifications to a Kafka topic.
 
 This new service is configured using the following connector properties:
