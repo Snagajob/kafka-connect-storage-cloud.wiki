@@ -1,6 +1,6 @@
 This is a fork of the [Kafka Connect Sink Connector for S3](https://github.com/confluentinc/kafka-connect-storage-cloud). We can use this forked repository to make required tweaks to the S3 connector, and hopefully, submit those tweaks back to the original repo to be included in a future release.
 
-Our customizations have been added to the following branch(es) of the _forked_ repo to support local builds:
+Our customizations have been added to the following branch(es) of this _forked_ repo to support local builds:
 
 | Branch | Description |
 |--------|-------------|
